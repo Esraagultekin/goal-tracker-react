@@ -1,7 +1,11 @@
+/* Tüm elementlerde padding ve border hesaplamasını width/height içine dahil eder.
+   Layout hesaplamalarında daha kontrollü bir yapı sağlar. */
 * {
   box-sizing: border-box;
 }
 
+/* Sayfanın varsayılan margin değerini sıfırlar
+   ve genel font ailesini belirler */
 body {
   margin: 0;
   font-family: Arial, sans-serif;
